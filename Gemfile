@@ -65,4 +65,4 @@ group :test do
   gem "capybara"
   gem "selenium-webdriver"
 end
-gem "rails_event_store", "~> 2.17.1"
+gem "rails_event_store", "~> 2.18.0"
